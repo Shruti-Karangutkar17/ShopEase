@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F3F7F5"/>
+  <circle cx="320" cy="240" r="155" fill="#16A34A" fill-opacity="0.12"/>
+  <circle cx="320" cy="240" r="110" fill="#16A34A" fill-opacity="0.16"/>
+  
+    <circle cx="320" cy="230" r="95" fill="#1E293B"/>
+    <path d="M242 178 Q320 230 242 282" stroke="#22C55E" stroke-width="8" fill="none"/>
+    <path d="M398 178 Q320 230 398 282" stroke="#22C55E" stroke-width="8" fill="none"/>
+    <line x1="225" y1="230" x2="415" y2="230" stroke="#475569" stroke-width="6"/>
+  
+  <text x="320" y="428" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="2" fill="#334155">SPORTS & FITNESS</text>
+</svg>

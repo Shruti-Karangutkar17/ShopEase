@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F8F7F4"/>
+  <circle cx="320" cy="240" r="155" fill="#B45309" fill-opacity="0.12"/>
+  <circle cx="320" cy="240" r="110" fill="#B45309" fill-opacity="0.16"/>
+  
+    <path d="M235 130 L280 112 Q320 135 360 112 L405 130 L445 188 L405 212 L386 184 V345 H254 V184 L235 212 L195 188 Z" fill="#1E293B"/>
+    <path d="M285 114 Q320 144 355 114" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round"/>
+  
+  <text x="320" y="428" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="2" fill="#334155">CURATED APPAREL</text>
+</svg>

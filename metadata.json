@@ -1,0 +1,6 @@
+{
+  "name": "ShopEase",
+  "description": "ShopEase is a modern e-commerce platform with a full customer storefront, real-time order tracking, returns and support workflows, and a role-based staff management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
